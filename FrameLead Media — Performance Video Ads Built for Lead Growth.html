@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FrameLead Media — Performance Video Ads Built for Lead Growth</title>
+  <meta name="description" content="Point-to-point 9:16 performance video ads in 48 hours for home-service, real estate, and compliant clinic brands. Start with 1 free custom sample." />
+
+  <!-- Inline SVG Favicon matching FrameLead Media Obsidian-Copper-Teal Icon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0C10'/%3E%3Crect x='11' y='15' width='24' height='34' rx='7' fill='none' stroke='%23F7F5F0' stroke-width='4.5'/%3E%3Crect x='29' y='15' width='24' height='34' rx='7' fill='none' stroke='%2314B8A6' stroke-width='4.5'/%3E%3Cpolygon points='26,23 42,32 26,41' fill='%23E09F5A'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0A0C10',
+            surface: '#11141B',
+            surfaceLight: '#181D27',
+            ivory: '#F7F5F0',
+            copper: '#E09F5A',
+            tealbrand: '#14B8A6',
+            muted: '#94A3B8'
+          },
+          fontFamily: {
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            sans: ['Instrument Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root {
+      --bg: #0A0C10;
+      --surface: #11141B;
+      --ivory: #F7F5F0;
+      --copper: #E09F5A;
+      --teal: #14B8A6;
+    }
+    body {
+      background-color: var(--bg);
+      color: var(--ivory);
+      font-family: 'Instrument Sans', sans-serif;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .font-mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    /* Precision architectural blueprint grid (no AI particles) */
+    .tech-grid {
+      background-image:
+        linear-gradient(to right, rgba(247, 245, 240, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(247, 245, 240, 0.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.35) 65%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.35) 65%, transparent 100%);
+    }
+    /* Animated SVG growth curve draw */
+    @keyframes drawCurve {
+      from { stroke-dashoffset: 620; }
+      to { stroke-dashoffset: 0; }
+    }
+    .growth-line {
+      stroke-dasharray: 620;
+      stroke-dashoffset: 620;
+      animation: drawCurve 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reel-card {
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .reel-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(224, 159, 90, 0.6);
+    }
+    .filter-btn.active {
+      background-color: #E09F5A;
+      color: #0A0C10;
+      border-color: #E09F5A;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-copper selection:text-obsidian">
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-obsidian/85 border-b border-ivory/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 group shrink-0">
+        <svg class="w-8 h-8 rounded-lg shrink-0" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#11141B" stroke="rgba(247,245,240,0.14)" stroke-width="2"/>
+          <rect x="11" y="15" width="24" height="34" rx="7" fill="none" stroke="#F7F5F0" stroke-width="4.5"/>
+          <rect x="29" y="15" width="24" height="34" rx="7" fill="none" stroke="#14B8A6" stroke-width="4.5"/>
+          <polygon points="26,23 42,32 26,41" fill="#E09F5A"/>
+        </svg>
+        <span class="font-display font-bold text-base sm:text-lg tracking-tight text-ivory group-hover:text-copper transition-colors">FrameLead Media</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-muted">
+        <a href="#portfolio" class="hover:text-ivory transition-colors">7 Sample Ads</a>
+        <a href="#process" class="hover:text-ivory transition-colors">How It Works</a>
+        <a href="#pricing" class="hover:text-ivory transition-colors">50/50 Terms</a>
+        <a href="#faq" class="hover:text-ivory transition-colors">FAQ</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="#start" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-copper text-obsidian font-semibold text-xs sm:text-sm hover:brightness-110 transition-all whitespace-nowrap">
+          Get Free Sample
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="relative">
+
+    <!-- BLOCK 1: POINT-TO-POINT HERO + CREATIVE GROWTH ARCHITECTURE -->
+    <section class="relative pt-12 pb-16 sm:pt-16 sm:pb-24 border-b border-ivory/10 overflow-hidden">
+      <!-- Precision Grid + Subtle Top Spotlight (zero floating particles) -->
+      <div class="tech-grid absolute inset-0 pointer-events-none"></div>
+      <div class="absolute inset-x-0 top-0 h-80 bg-[radial-gradient(ellipse_65%_50%_at_50%_0%,rgba(20,184,166,0.10),transparent)] pointer-events-none"></div>
+
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column: Direct Headline & Offer -->
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-surface border border-ivory/15 font-mono text-xs text-tealbrand mb-5">
+              <span class="w-1.5 h-1.5 rounded-full bg-tealbrand"></span>
+              LAUNCH OFFER · FIRST 50 CLIENTS
+            </div>
+
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl tracking-tight text-ivory leading-[1.08]">
+              Short-form video ads engineered to book <span class="text-copper">high-ticket jobs</span>.
+            </h1>
+
+            <p class="mt-5 text-base sm:text-lg text-muted max-w-xl leading-relaxed">
+              5 custom 9:16 native ads delivered in 48 hours for <strong class="text-ivory font-semibold">$500</strong> (launch pricing instead of $5,000 studio shoots). Start with <strong class="text-ivory font-semibold">1 free custom sample ad</strong> first—no camera crew required.
+            </p>
+
+            <div class="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+              <a href="#start" class="text-center px-6 py-3.5 rounded-lg bg-copper text-obsidian font-semibold text-sm sm:text-base hover:brightness-110 transition-all">
+                Get a Free Sample Ad
+              </a>
+              <a href="https://cal.com/" target="_blank" rel="noopener noreferrer" class="text-center px-6 py-3.5 rounded-lg bg-surface border border-ivory/20 text-ivory font-semibold text-sm sm:text-base hover:border-tealbrand/60 transition-all">
+                Book a 15-Min Call
+              </a>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-ivory/10 grid grid-cols-3 gap-4 max-w-lg">
+              <div>
+                <div class="font-mono text-xs text-muted">SAMPLE</div>
+                <div class="font-display font-bold text-lg text-tealbrand mt-0.5">$0 Free</div>
+              </div>
+              <div>
+                <div class="font-mono text-xs text-muted">ADVANCE</div>
+                <div class="font-display font-bold text-lg text-ivory mt-0.5">50% ($250)</div>
+              </div>
+              <div>
+                <div class="font-mono text-xs text-muted">ON DELIVERY</div>
+                <div class="font-display font-bold text-lg text-copper mt-0.5">50% ($250)</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Purposeful Growth & Creative Data Visual (SVG) -->
+          <div class="lg:col-span-5">
+            <div class="bg-surface border border-ivory/15 rounded-xl p-5 sm:p-6 shadow-2xl">
+              <div class="flex items-center justify-between border-b border-ivory/10 pb-3 mb-4">
+                <span class="font-mono text-xs text-ivory/80">CREATIVE_CONVERSION_SYSTEM</span>
+                <span class="font-mono text-[11px] text-tealbrand">48H_DELIVERY</span>
+              </div>
+
+              <!-- Crisp SVG Growth & Hook-Retention Graphic -->
+              <svg viewBox="0 0 420 210" class="w-full h-auto" role="img" aria-label="Creative hook retention and lead growth trajectory diagram">
+                <!-- Gridlines -->
+                <line x1="28" y1="35" x2="404" y2="35" stroke="rgba(247,245,240,0.07)" stroke-width="1"/>
+                <line x1="28" y1="85" x2="404" y2="85" stroke="rgba(247,245,240,0.07)" stroke-width="1"/>
+                <line x1="28" y1="135" x2="404" y2="135" stroke="rgba(247,245,240,0.07)" stroke-width="1"/>
+                <line x1="28" y1="175" x2="404" y2="175" stroke="rgba(247,245,240,0.16)" stroke-width="1"/>
+
+                <!-- Generic Studio Ad Baseline (Flat/Dropping) -->
+                <path d="M 36 140 C 110 144, 210 154, 392 160" fill="none" stroke="rgba(148,163,184,0.4)" stroke-width="2" stroke-dasharray="5 5"/>
+                <text x="275" y="150" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">Generic Studio Ad</text>
+
+                <!-- Native Stealth Ad Growth Curve -->
+                <path class="growth-line" d="M 36 142 C 95 138, 130 112, 185 92 C 245 70, 310 48, 392 28" fill="none" stroke="#E09F5A" stroke-width="3" stroke-linecap="round"/>
+
+                <!-- Milestone Nodes -->
+                <circle cx="36" cy="142" r="5" fill="#14B8A6"/>
+                <circle cx="185" cy="92" r="5" fill="#14B8A6"/>
+                <circle cx="392" cy="28" r="6" fill="#E09F5A"/>
+
+                <!-- Point-to-point Node Labels -->
+                <text x="36" y="196" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="start">0-3s HOOK</text>
+                <text x="185" y="196" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">NATIVE PROOF</text>
+                <text x="392" y="196" fill="#E09F5A" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="end">BOOKED LEAD</text>
+
+                <!-- Top Callout Pill -->
+                <rect x="252" y="14" width="122" height="22" rx="4" fill="#181D27" stroke="rgba(224,159,90,0.45)" stroke-width="1"/>
+                <text x="313" y="29" fill="#E09F5A" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">5 ANGLES / PACK</text>
+              </svg>
+
+              <div class="mt-4 pt-3 border-t border-ivory/10 grid grid-cols-3 gap-2 text-center font-mono text-[11px]">
+                <div class="bg-obsidian/70 rounded-md py-2 px-1">
+                  <div class="text-ivory font-semibold">9:16</div>
+                  <div class="text-muted text-[10px]">REELS / TIKTOK</div>
+                </div>
+                <div class="bg-obsidian/70 rounded-md py-2 px-1">
+                  <div class="text-tealbrand font-semibold">85% MUTED</div>
+                  <div class="text-muted text-[10px]">BURNT CAPTIONS</div>
+                </div>
+                <div class="bg-obsidian/70 rounded-md py-2 px-1">
+                  <div class="text-copper font-semibold">100%</div>
+                  <div class="text-muted text-[10px]">COMPLIANT</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 2: 7-VIDEO PORTFOLIO SHOWCASE -->
+    <section id="portfolio" class="py-16 sm:py-20 border-b border-ivory/10 reveal">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-widest text-tealbrand">01 // PORTFOLIO &amp; STORY CONCEPTS</span>
+            <h2 class="mt-2 font-display font-bold text-2xl sm:text-4xl text-ivory">7 Native Ad Concepts Built to Stop the Scroll</h2>
+            <p class="mt-2 text-sm sm:text-base text-muted max-w-2xl">
+              Crafted to blend into organic feeds while driving qualified leads. Labeled clearly as spec portfolio concepts.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filter portfolio videos by niche">
+            <button type="button" class="filter-btn active px-3.5 py-1.5 rounded-md border border-ivory/15 font-mono text-xs font-medium transition-all" data-filter="all">ALL (7)</button>
+            <button type="button" class="filter-btn px-3.5 py-1.5 rounded-md border border-ivory/15 font-mono text-xs font-medium text-muted hover:text-ivory transition-all" data-filter="home">HOME SERVICES</button>
+            <button type="button" class="filter-btn px-3.5 py-1.5 rounded-md border border-ivory/15 font-mono text-xs font-medium text-muted hover:text-ivory transition-all" data-filter="realestate">REAL ESTATE</button>
+            <button type="button" class="filter-btn px-3.5 py-1.5 rounded-md border border-ivory/15 font-mono text-xs font-medium text-muted hover:text-ivory transition-all" data-filter="health">CLINICS</button>
+          </div>
+        </div>
+
+        <div id="video-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+
+        <div class="mt-10 text-center">
+          <a href="#start" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-copper text-obsidian font-semibold text-sm hover:brightness-110 transition-all">
+            Get a Free Sample Ad for Your Business
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 3: HOW IT WORKS & 50/50 PAYMENT FLOW -->
+    <section id="process" class="py-16 sm:py-20 bg-surface/40 border-b border-ivory/10 reveal">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mb-12">
+          <span class="font-mono text-xs uppercase tracking-widest text-copper">02 // EXECUTION &amp; PAYMENT FLOW</span>
+          <h2 class="mt-2 font-display font-bold text-2xl sm:text-4xl text-ivory">Point-to-Point Delivery in 48 Hours</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-surface border border-ivory/10 rounded-xl p-6">
+            <div class="font-mono text-xs text-tealbrand mb-3">STEP 01 · $0 UPFRONT</div>
+            <h3 class="font-display font-bold text-lg text-ivory">Request Your Free Sample</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">Answer 5 short questions below or book a 15-minute call. We research your niche and send 1 custom 20-second ad at zero cost.</p>
+          </div>
+          <div class="bg-surface border border-ivory/10 rounded-xl p-6">
+            <div class="font-mono text-xs text-copper mb-3">STEP 02 · 50% ADVANCE</div>
+            <h3 class="font-display font-bold text-lg text-ivory">Approve &amp; Pay $250</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">Once you approve the sample, we send a Payoneer Payment Request or Upwork Direct Contract link for 50% ($250) to produce your 5-ad pack.</p>
+          </div>
+          <div class="bg-surface border border-ivory/10 rounded-xl p-6">
+            <div class="font-mono text-xs text-ivory/80 mb-3">STEP 03 · 50% ON DELIVERY</div>
+            <h3 class="font-display font-bold text-lg text-ivory">48h Delivery &amp; Final $250</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">Receive all 5 vertical ads with distinct hooks and captions. Settle the remaining 50% ($250) when every video is approved.</p>
+          </div>
+        </div>
+
+        <div class="mt-10 text-center">
+          <a href="#start" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-copper text-obsidian font-semibold text-sm hover:brightness-110 transition-all">
+            Get a Free Sample Ad for Your Business
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 4: ZERO-FRICTION BENEFITS & COMPLIANCE -->
+    <section id="pricing" class="py-16 sm:py-20 border-b border-ivory/10 reveal">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6">
+            <span class="font-mono text-xs uppercase tracking-widest text-tealbrand">03 // BUILT FOR ACCOUNT SAFETY</span>
+            <h2 class="mt-2 font-display font-bold text-2xl sm:text-4xl text-ivory leading-tight">Zero film crews. Zero fake claims. Full ad compliance.</h2>
+            <p class="mt-4 text-sm sm:text-base text-muted leading-relaxed">
+              Every script and frame passes a strict compliance check before delivery—no unverified promises, no third-party logos, and full adherence to Meta Advertising Standards and health-service rules.
+            </p>
+            <ul class="mt-6 space-y-3 text-sm text-ivory/90">
+              <li class="flex items-start gap-2.5"><span class="text-tealbrand font-mono font-bold">[+]</span> <span><strong>5 distinct hooks &amp; angles</strong> per pack to beat creative fatigue</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-tealbrand font-mono font-bold">[+]</span> <span><strong>Burnt-in captions</strong> engineered for muted mobile feeds</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-tealbrand font-mono font-bold">[+]</span> <span><strong>Milestone escrow:</strong> Payoneer Card/ACH or Upwork Direct Contracts</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-tealbrand font-mono font-bold">[+]</span> <span><strong>Optional $1,500–$2,000/mo retainer</strong> for weekly fresh variations</span></li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-6 bg-surface border border-copper/40 rounded-xl p-6 sm:p-8">
+            <div class="flex items-center justify-between gap-4 border-b border-ivory/10 pb-4">
+              <div>
+                <div class="font-mono text-xs uppercase tracking-wider text-copper">LAUNCH PACK</div>
+                <div class="font-display font-bold text-2xl text-ivory mt-0.5">5 Custom Video Ads</div>
+              </div>
+              <div class="text-right">
+                <div class="font-mono text-xs text-muted line-through">$5,000 studio</div>
+                <div class="font-display font-bold text-3xl text-copper">$500</div>
+              </div>
+            </div>
+
+            <div class="mt-5 space-y-3 text-sm text-muted font-mono">
+              <div class="flex justify-between"><span>1. Custom sample ad</span><span class="text-tealbrand font-semibold">FREE ($0)</span></div>
+              <div class="flex justify-between"><span>2. Advance on approval</span><span class="text-ivory font-semibold">$250 (50%)</span></div>
+              <div class="flex justify-between"><span>3. Final on 48h delivery</span><span class="text-ivory font-semibold">$250 (50%)</span></div>
+            </div>
+
+            <div class="mt-7 flex flex-col gap-3">
+              <a href="#start" class="w-full text-center px-6 py-3.5 rounded-lg bg-copper text-obsidian font-semibold text-sm hover:brightness-110 transition-all">
+                Get a Free Sample Ad for Your Business
+              </a>
+              <a href="https://cal.com/" target="_blank" rel="noopener noreferrer" class="w-full text-center px-6 py-3 rounded-lg bg-obsidian border border-ivory/20 text-ivory font-medium text-sm hover:border-tealbrand/60 transition-all">
+                Book a 15-Min Discovery Call
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 5: FAQ & DIRECT INTAKE FORM -->
+    <section id="faq" class="py-16 sm:py-20 border-b border-ivory/10 reveal">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6">
+        <div class="mb-10">
+          <span class="font-mono text-xs uppercase tracking-widest text-tealbrand">04 // QUESTIONS</span>
+          <h2 class="mt-2 font-display font-bold text-2xl sm:text-3xl text-ivory">Frequently Asked Questions</h2>
+        </div>
+
+        <div id="faq-list" class="space-y-3"></div>
+
+        <div class="mt-8 text-center">
+          <a href="#start" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-copper text-obsidian font-semibold text-sm hover:brightness-110 transition-all">
+            Get a Free Sample Ad for Your Business
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTAKE & BOOKING SECTION -->
+    <section id="start" class="py-16 sm:py-20 bg-surface/40 reveal">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6">
+        <div class="bg-surface border border-ivory/15 rounded-xl p-6 sm:p-10">
+          <span class="font-mono text-xs uppercase tracking-widest text-copper">05 // START RISK-FREE</span>
+          <h2 class="mt-2 font-display font-bold text-2xl sm:text-3xl text-ivory">Claim Your Free Custom Sample Ad</h2>
+          <p class="mt-2 text-sm text-muted">
+            Fill out 5 quick details. We'll send back 1 custom 9:16 sample ad within 24–48 hours—zero payment required upfront.
+          </p>
+
+          <!-- Web3Forms-ready form (replace YOUR_WEB3FORMS_ACCESS_KEY with your free key from web3forms.com) -->
+          <form id="intake-form" action="https://api.web3forms.com/submit" method="POST" class="mt-6 space-y-4">
+            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+            <input type="hidden" name="subject" value="New Free Sample Ad Request — FrameLead Media" />
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="company" class="block text-xs font-medium text-ivory/80 mb-1.5">Company Name *</label>
+                <input id="company" name="company" type="text" required placeholder="e.g., SunPeak Solar" class="w-full px-3.5 py-2.5 rounded-lg bg-obsidian border border-ivory/15 text-sm text-ivory placeholder:text-muted/60 focus:outline-none focus:border-copper" />
+              </div>
+              <div>
+                <label for="city" class="block text-xs font-medium text-ivory/80 mb-1.5">City / Service Area *</label>
+                <input id="city" name="city" type="text" required placeholder="e.g., Austin, TX or Mersin" class="w-full px-3.5 py-2.5 rounded-lg bg-obsidian border border-ivory/15 text-sm text-ivory placeholder:text-muted/60 focus:outline-none focus:border-copper" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="email" class="block text-xs font-medium text-ivory/80 mb-1.5">Your Email *</label>
+                <input id="email" name="email" type="email" required placeholder="you@company.com" class="w-full px-3.5 py-2.5 rounded-lg bg-obsidian border border-ivory/15 text-sm text-ivory placeholder:text-muted/60 focus:outline-none focus:border-copper" />
+              </div>
+              <div>
+                <label for="payment_pref" class="block text-xs font-medium text-ivory/80 mb-1.5">Preferred Payment Rail (After Sample)</label>
+                <select id="payment_pref" name="payment_pref" class="w-full px-3.5 py-2.5 rounded-lg bg-obsidian border border-ivory/15 text-sm text-ivory focus:outline-none focus:border-copper">
+                  <option value="Payoneer (Card / US ACH)">Payoneer (Card / US ACH)</option>
+                  <option value="Upwork Direct Contracts (Escrow)">Upwork Direct Contracts (Escrow)</option>
+                  <option value="Bank IBAN (Türkiye TRY)">Bank IBAN (Türkiye TRY)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="offer" class="block text-xs font-medium text-ivory/80 mb-1.5">Main Service &amp; Offer *</label>
+              <textarea id="offer" name="offer" rows="3" required placeholder="What service do you want to promote and what should the CTA say? (e.g., Free roof &amp; solar savings check)" class="w-full px-3.5 py-2.5 rounded-lg bg-obsidian border border-ivory/15 text-sm text-ivory placeholder:text-muted/60 focus:outline-none focus:border-copper"></textarea>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center gap-3 pt-2">
+              <button type="submit" class="w-full sm:w-auto px-7 py-3 rounded-lg bg-copper text-obsidian font-semibold text-sm hover:brightness-110 transition-all">
+                Send Free Sample Request
+              </button>
+              <a href="https://cal.com/" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto text-center px-6 py-3 rounded-lg border border-ivory/20 text-ivory text-sm font-medium hover:border-tealbrand/60 transition-all">
+                Or Book a 15-Min Call
+              </a>
+            </div>
+            <p id="form-status" class="text-xs text-tealbrand hidden pt-1"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="py-10 border-t border-ivory/10 text-center text-xs text-muted">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="font-display font-semibold text-ivory">FrameLead Media</span>
+        <span>· Performance Video Ad Studio</span>
+      </div>
+      <div>Payments via Payoneer &amp; Upwork Direct Contracts · <a href="mailto:hello@frameleadmedia.com" class="text-ivory hover:text-copper underline">hello@frameleadmedia.com</a></div>
+    </div>
+  </footer>
+
+  <!-- Video Lightbox Modal -->
+  <div id="video-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/90 backdrop-blur-md p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="relative w-full max-w-sm bg-surface border border-ivory/20 rounded-xl overflow-hidden shadow-2xl">
+      <div class="flex items-center justify-between px-4 py-3 border-b border-ivory/10">
+        <div>
+          <span id="modal-tag" class="font-mono text-[11px] font-semibold uppercase tracking-wider text-tealbrand"></span>
+          <h3 id="modal-title" class="font-display font-semibold text-sm text-ivory"></h3>
+        </div>
+        <button id="close-modal" type="button" class="w-8 h-8 rounded-lg bg-obsidian text-ivory hover:text-copper flex items-center justify-center text-lg" aria-label="Close video">&times;</button>
+      </div>
+      <div class="aspect-[9/16] bg-obsidian flex items-center justify-center relative">
+        <video id="modal-video" class="w-full h-full object-cover" controls playsinline></video>
+        <div id="video-fallback" class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-obsidian/95">
+          <div class="w-12 h-12 rounded-full bg-copper/15 text-copper flex items-center justify-center text-xl mb-3">&#9654;</div>
+          <p class="font-display font-semibold text-ivory text-sm">Concept Preview Ready</p>
+          <p id="fallback-note" class="text-xs text-muted mt-1.5 leading-relaxed"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PORTFOLIO_VIDEOS = [
+      { id: 1, category: 'home', tag: 'SOLAR // HOOK', title: 'Electric Bill Shock', hook: '"Why did my bill jump when the thermostat stayed at 72°F?"', src: 'videos/sample-01.mp4', angle: 'Bill-shock pattern interrupt + rooftop solar proof' },
+      { id: 2, category: 'home', tag: 'HVAC // MECHANISM', title: 'The $140 AC Coil Trap', hook: 'Macro dirty condenser fins vs. quick efficiency check', src: 'videos/sample-02.mp4', angle: 'Hidden danger mechanism + technician walkthrough' },
+      { id: 3, category: 'home', tag: 'ROOFING // LOSS', title: 'Never Paint Over a Leak', hook: '"That small ceiling ring is the finish line, not the start."', src: 'videos/sample-03.mp4', angle: 'Minor $300 flashing fix vs. $10k+ decking damage' },
+      { id: 4, category: 'realestate', tag: 'REAL ESTATE // GUIDE', title: '3 Checks Before Tapu', hook: 'Street-level Mersin/Antalya buyer verification walk', src: 'videos/sample-04.mp4', angle: 'Foreign-buyer trust guide (zero hype)' },
+      { id: 5, category: 'health', tag: 'DENTAL // COMPLIANT', title: 'Fear vs. 3D Digital Scan', hook: 'Painless scan walkthrough — zero fake before/afters', src: 'videos/sample-05.mp4', angle: '18+ Meta & Health-Tourism compliant explainer' },
+      { id: 6, category: 'home', tag: 'SOLAR // STORY', title: 'First Summer Utility Relief', hook: 'Last year’s thick bill vs. this month’s single sheet', src: 'videos/sample-06.mp4', angle: 'Authentic kitchen-table story concept' },
+      { id: 7, category: 'health', tag: 'CLINICS // CHECKLIST', title: '3 Questions Before Booking', hook: 'Doctor name, HealthTürkiye badge & written aftercare', src: 'videos/sample-07.mp4', angle: 'Authority checklist for UK/EU patients' }
+    ];
+
+    const FAQ_ITEMS = [
+      { q: 'What kind of ads do we get for $500?', a: 'You receive 5 vertical (9:16) native video ads built with distinct 3-second hooks, burnt-in captions, and clear calls to action—designed for Meta Reels, TikTok, and YouTube Shorts.' },
+      { q: 'Do I need to film anything myself?', a: 'No. We script, generate visuals, animate, edit, and add voiceovers end-to-end. You only answer 5 quick questions about your service and offer.' },
+      { q: 'How does the 50% / 50% payment work?', a: 'Your first 1 custom sample ad is 100% free. Only if you love it, you pay 50% ($250) via Payoneer or Upwork Direct Contracts to start the 5-ad pack, and the final 50% ($250) when all 5 ads are delivered and approved.' },
+      { q: 'Are healthcare and clinic ads compliant?', a: 'Yes. We never generate fake AI patient before-and-after faces, never use banned personal-attribute copy, and follow Turkish Health Tourism and Meta 18+ ad standards.' }
+    ];
+
+    const grid = document.getElementById('video-grid');
+    function renderVideos(filter = 'all') {
+      const list = filter === 'all' ? PORTFOLIO_VIDEOS : PORTFOLIO_VIDEOS.filter(v => v.category === filter);
+      grid.innerHTML = list.map(v => `
+        <article class="reel-card bg-surface border border-ivory/10 rounded-xl overflow-hidden flex flex-col cursor-pointer" data-video-id="${v.id}">
+          <div class="relative aspect-[9/16] bg-gradient-to-b from-surfaceLight via-obsidian to-obsidian p-4 flex flex-col justify-between">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-1 rounded bg-obsidian/80 border border-ivory/10 font-mono text-[10px] font-medium text-tealbrand">${v.tag}</span>
+              <span class="font-mono text-[11px] text-muted">0${v.id}</span>
+            </div>
+            <div class="my-auto flex flex-col items-center text-center">
+              <div class="w-11 h-11 rounded-full bg-copper text-obsidian flex items-center justify-center text-base font-bold shadow-lg mb-3">&#9654;</div>
+              <p class="text-xs text-ivory/90 font-medium leading-snug px-2">${v.hook}</p>
+            </div>
+            <div class="font-mono text-[10px] text-muted border-t border-ivory/10 pt-2.5">SPEC_CONCEPT // 9:16</div>
+          </div>
+          <div class="p-4 bg-surface border-t border-ivory/10">
+            <h3 class="font-display font-bold text-base text-ivory">${v.title}</h3>
+            <p class="text-xs text-muted mt-1">${v.angle}</p>
+          </div>
+        </article>
+      `).join('');
+
+      grid.querySelectorAll('[data-video-id]').forEach(card => {
+        card.addEventListener('click', () => openModal(Number(card.dataset.videoId)));
+      });
+    }
+    renderVideos();
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('active');
+          b.classList.add('text-muted');
+        });
+        btn.classList.add('active');
+        btn.classList.remove('text-muted');
+        renderVideos(btn.dataset.filter);
+      });
+    });
+
+    const modal = document.getElementById('video-modal');
+    const modalVideo = document.getElementById('modal-video');
+    const fallback = document.getElementById('video-fallback');
+    const fallbackNote = document.getElementById('fallback-note');
+
+    function openModal(id) {
+      const item = PORTFOLIO_VIDEOS.find(v => v.id === id);
+      if (!item) return;
+      document.getElementById('modal-tag').textContent = item.tag;
+      document.getElementById('modal-title').textContent = item.title;
+      fallback.classList.add('hidden');
+      modalVideo.classList.remove('hidden');
+      modalVideo.src = item.src;
+      modalVideo.onerror = () => {
+        modalVideo.classList.add('hidden');
+        fallback.classList.remove('hidden');
+        fallbackNote.textContent = `Upload "${item.src}" to your GitHub repo to play this reel directly here. Angle: ${item.angle}.`;
+      };
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      modalVideo.pause();
+      modalVideo.removeAttribute('src');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+    document.getElementById('close-modal').addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+
+    const faqList = document.getElementById('faq-list');
+    faqList.innerHTML = FAQ_ITEMS.map((item, idx) => `
+      <div class="bg-surface border border-ivory/10 rounded-xl overflow-hidden">
+        <button type="button" class="faq-toggle w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-semibold text-sm sm:text-base text-ivory hover:text-copper transition-colors" data-faq="${idx}">
+          <span>${item.q}</span>
+          <span class="font-mono text-copper text-lg leading-none">+</span>
+        </button>
+        <div class="faq-body hidden px-5 pb-4 text-sm text-muted leading-relaxed">${item.a}</div>
+      </div>
+    `).join('');
+
+    faqList.querySelectorAll('.faq-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const body = btn.nextElementSibling;
+        const icon = btn.querySelector('span:last-child');
+        const isOpen = !body.classList.contains('hidden');
+        body.classList.toggle('hidden', isOpen);
+        icon.textContent = isOpen ? '+' : '−';
+      });
+    });
+
+    const form = document.getElementById('intake-form');
+    const statusEl = document.getElementById('form-status');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const key = form.querySelector('input[name="access_key"]').value;
+      statusEl.classList.remove('hidden');
+      if (key === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+        statusEl.textContent = 'Preview mode: Add your free Web3Forms access_key in index.html to receive submissions directly in Gmail.';
+        return;
+      }
+      statusEl.textContent = 'Sending your request...';
+      try {
+        const res = await fetch(form.action, { method: 'POST', body: new FormData(form) });
+        const data = await res.json();
+        if (data.success) {
+          statusEl.textContent = 'Request received! We will send your free sample ad within 24–48 hours.';
+          form.reset();
+        } else {
+          statusEl.textContent = 'Could not send right now. Please email hello@frameleadmedia.com directly.';
+        }
+      } catch {
+        statusEl.textContent = 'Network error. Please email hello@frameleadmedia.com directly.';
+      }
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
